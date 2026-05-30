@@ -1,12 +1,12 @@
-# forkd-legal
+# crave-legal
 
-Hosted legal documents for the **FORKD** iOS app, served via GitHub Pages.
+Hosted legal documents for the **CRAVE** iOS app, served via GitHub Pages.
 
 - **Terms of Service** — [terms.md](./terms.md)
 - **Privacy Policy** — [privacy.md](./privacy.md)
 - **Community Guidelines** — [guidelines.md](./guidelines.md)
 
-Live site: <https://szedash-boop.github.io/forkd-legal/>
+Live site: <https://szedash-boop.github.io/crave-legal/>
 
 ## Updating
 

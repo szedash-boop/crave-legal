@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["V5T45TBTS8.app.forkd.ios"],
+        "appIDs": ["V5T45TBTS8.app.crave.ios"],
         "components": [
           {
             "/": "/post/*",

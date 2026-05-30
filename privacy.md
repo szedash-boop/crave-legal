@@ -3,12 +3,12 @@ layout: default
 title: Privacy Policy
 ---
 
-# FORKD — Privacy Policy
+# CRAVE — Privacy Policy
 
-**Effective date:** 2026-05-07
-**Version:** 2026-05-06
+**Effective date:** 2026-05-31
+**Version:** 2026-05-31
 
-This Privacy Policy explains what data FORKD ("**we**," "**us**," "**our**") collects, why we collect it, how we use it, who we share it with, and the choices you have. It is written to comply with **Apple App Store Review Guideline 5.1.1** and applicable privacy laws (GDPR, CCPA, and similar).
+This Privacy Policy explains what data CRAVE ("**we**," "**us**," "**our**") collects, why we collect it, how we use it, who we share it with, and the choices you have. It is written to comply with **Apple App Store Review Guideline 5.1.1** and applicable privacy laws (GDPR, CCPA, and similar).
 
 If anything here is unclear, email **szedash@gmail.com**.
 
@@ -44,19 +44,19 @@ If anything here is unclear, email **szedash@gmail.com**.
 
 ### Optional: phone-number hash for friend-finding
 
-If you choose to find friends from your phone book, FORKD computes a **SHA-256 hash** of phone numbers **on your device**. **We never receive or store your real phone numbers or your contact list.** We store only the resulting hashes, and access to the `phone_sha256` column is **revoked from all other users** at the database level — only the matching algorithm can read it. You can disable this feature at any time.
+If you choose to find friends from your phone book, CRAVE computes a **SHA-256 hash** of phone numbers **on your device**. **We never receive or store your real phone numbers or your contact list.** We store only the resulting hashes, and access to the `phone_sha256` column is **revoked from all other users** at the database level — only the matching algorithm can read it. You can disable this feature at any time.
 
 ### Data we do NOT collect
 
 - We do not collect precise GPS coordinates.
-- We do not collect health data, financial data, browsing history outside FORKD, or contacts list contents.
-- We do not use third-party SDKs for advertising or cross-app tracking. The app does not include the AppTrackingTransparency prompt because nothing in FORKD performs tracking as Apple defines it.
+- We do not collect health data, financial data, browsing history outside CRAVE, or contacts list contents.
+- We do not use third-party SDKs for advertising or cross-app tracking. The app does not include the AppTrackingTransparency prompt because nothing in CRAVE performs tracking as Apple defines it.
 
 ## 3. How we use your data
 
 We use the data above only to:
 
-1. Provide the core functionality of FORKD (post, view, follow, comment, like, search, discover).
+1. Provide the core functionality of CRAVE (post, view, follow, comment, like, search, discover).
 2. Send service notifications (push, email confirmation, password reset).
 3. Keep the app safe (rate-limit abuse, investigate reports, enforce our [Terms](./terms)).
 4. Diagnose crashes and improve reliability.
@@ -66,7 +66,7 @@ We do not use your data for advertising, profiling, or training third-party AI m
 
 ## 4. How we share your data
 
-We share data only with the service providers listed below, only to the extent required for them to operate FORKD on our behalf, and only under contractual data-protection terms providing **the same or equivalent protection** required by Apple Guideline 5.1.1.
+We share data only with the service providers listed below, only to the extent required for them to operate CRAVE on our behalf, and only under contractual data-protection terms providing **the same or equivalent protection** required by Apple Guideline 5.1.1.
 
 | Provider | Purpose | Data sent | Region |
 |---|---|---|---|
@@ -86,7 +86,7 @@ We may disclose data when required by valid legal process (subpoena, court order
 
 ## 5. International transfers
 
-FORKD's primary data is hosted in **Tokyo, Japan (Supabase ap-northeast-1)**. Some service providers (Apple, Google, Sentry, Mapbox) operate from the United States. By using FORKD you consent to the transfer of your data to these jurisdictions, which may have different privacy protections than your country of residence.
+CRAVE's primary data is hosted in **Tokyo, Japan (Supabase ap-northeast-1)**. Some service providers (Apple, Google, Sentry, Mapbox) operate from the United States. By using CRAVE you consent to the transfer of your data to these jurisdictions, which may have different privacy protections than your country of residence.
 
 ## 6. Data retention
 
@@ -113,15 +113,15 @@ To exercise any of these rights, email **szedash@gmail.com**. We will respond wi
 
 You can also control these directly inside the app:
 
-- **Push notifications:** iOS Settings → Notifications → FORKD.
-- **Location:** iOS Settings → Privacy → Location Services → FORKD.
-- **Camera / Photos:** iOS Settings → Privacy → Camera / Photos → FORKD.
-- **Phone-hash matching:** Settings → Privacy → "Find friends by phone" toggle in FORKD.
-- **Account deletion:** Settings → Account → Delete Account in FORKD.
+- **Push notifications:** iOS Settings → Notifications → CRAVE.
+- **Location:** iOS Settings → Privacy → Location Services → CRAVE.
+- **Camera / Photos:** iOS Settings → Privacy → Camera / Photos → CRAVE.
+- **Phone-hash matching:** Settings → Privacy → "Find friends by phone" toggle in CRAVE.
+- **Account deletion:** Settings → Account → Delete Account in CRAVE.
 
 ## 8. Security
 
-- All traffic between FORKD and our servers uses **TLS 1.2 or higher** (no `NSAppTransportSecurity` exceptions).
+- All traffic between CRAVE and our servers uses **TLS 1.2 or higher** (no `NSAppTransportSecurity` exceptions).
 - Authorization is enforced at the database layer with **PostgreSQL Row-Level Security**, so other users cannot read data they should not see, even if there is a bug in the app.
 - Photo metadata (EXIF/GPS) is **stripped server-side** before public delivery.
 - Phone numbers are **hashed on-device** and the hash column is revoked from all user roles.
@@ -131,11 +131,11 @@ No system is perfectly secure. If we discover a breach affecting your data, we w
 
 ## 9. Children
 
-FORKD is rated **12+** in the App Store and is not intended for users under **13**. We do not knowingly collect personal information from children under 13. If we learn that we have, we will delete it. If you believe we have collected such information, email **szedash@gmail.com**.
+CRAVE is rated **12+** in the App Store and is not intended for users under **13**. We do not knowingly collect personal information from children under 13. If we learn that we have, we will delete it. If you believe we have collected such information, email **szedash@gmail.com**.
 
 ## 10. Third-party content
 
-FORKD displays user-generated content. Other users' posts, comments, and profiles are governed by their own choices. Restaurant data (names, addresses) may be sourced from publicly available datasets and Mapbox.
+CRAVE displays user-generated content. Other users' posts, comments, and profiles are governed by their own choices. Restaurant data (names, addresses) may be sourced from publicly available datasets and Mapbox.
 
 ## 11. Changes to this Policy
 
@@ -147,4 +147,4 @@ For privacy questions, data requests, or to report a privacy concern: **szedash@
 
 ---
 
-*Last updated: 2026-05-07*
+*Last updated: 2026-05-31*

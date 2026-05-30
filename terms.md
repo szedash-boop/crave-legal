@@ -3,18 +3,18 @@ layout: default
 title: Terms of Service
 ---
 
-# FORKD — Terms of Service
+# CRAVE — Terms of Service
 
-**Effective date:** 2026-05-07
-**Version:** 2026-05-06
+**Effective date:** 2026-05-31
+**Version:** 2026-05-31
 
-Welcome to FORKD ("**we**," "**us**," "**our**"). FORKD is a social food-review app for iOS that lets users post dish reviews, restaurant reviews, lists, and recipes; follow other users; and discover places nearby. By creating an account or using the app, you agree to these Terms of Service ("**Terms**"). If you do not agree, do not use FORKD.
+Welcome to CRAVE ("**we**," "**us**," "**our**"). CRAVE is a social food-review app for iOS that lets users post dish reviews, restaurant reviews, lists, and recipes; follow other users; and discover places nearby. By creating an account or using the app, you agree to these Terms of Service ("**Terms**"). If you do not agree, do not use CRAVE.
 
 ---
 
 ## 1. Eligibility
 
-You must be at least **13 years old** to use FORKD. If you are between 13 and the age of majority in your jurisdiction, you confirm that a parent or legal guardian has reviewed and agreed to these Terms on your behalf. Apple rates FORKD **12+** in the App Store; we do not knowingly collect data from children under 13.
+You must be at least **13 years old** to use CRAVE. If you are between 13 and the age of majority in your jurisdiction, you confirm that a parent or legal guardian has reviewed and agreed to these Terms on your behalf. Apple rates CRAVE **12+** in the App Store; we do not knowingly collect data from children under 13.
 
 ## 2. Your account
 
@@ -25,7 +25,7 @@ You must be at least **13 years old** to use FORKD. If you are between 13 and th
 
 ## 3. Your content
 
-You retain ownership of the photos, reviews, lists, recipes, and other content you post ("**Your Content**"). By posting Your Content to FORKD you grant us a **worldwide, non-exclusive, royalty-free license** to host, store, reproduce, display, distribute, and create derivative works (such as image variants and thumbnails) of Your Content **solely for the purpose of operating, providing, and improving FORKD**. This license ends when you delete the content or your account, except to the extent that:
+You retain ownership of the photos, reviews, lists, recipes, and other content you post ("**Your Content**"). By posting Your Content to CRAVE you grant us a **worldwide, non-exclusive, royalty-free license** to host, store, reproduce, display, distribute, and create derivative works (such as image variants and thumbnails) of Your Content **solely for the purpose of operating, providing, and improving CRAVE**. This license ends when you delete the content or your account, except to the extent that:
 
 - copies have been shared with other users who have not deleted them, and
 - we are required to retain content for legal, security, or operational reasons (e.g., abuse investigations, backups awaiting routine deletion).
@@ -34,7 +34,7 @@ You represent that you own or have the necessary rights to post Your Content and
 
 ## 4. Acceptable use
 
-You agree **not** to use FORKD to:
+You agree **not** to use CRAVE to:
 
 - post unlawful, harassing, hateful, threatening, sexually explicit, or otherwise objectionable content;
 - impersonate any person or misrepresent your affiliation with anyone;
@@ -42,14 +42,14 @@ You agree **not** to use FORKD to:
 - attempt to gain unauthorized access to accounts, servers, or systems;
 - disrupt, overload, or interfere with the service or its infrastructure;
 - circumvent any moderation, blocking, reporting, or rate-limiting feature;
-- use FORKD for spam, paid promotion without disclosure, or commercial advertising without our written consent;
+- use CRAVE for spam, paid promotion without disclosure, or commercial advertising without our written consent;
 - submit fraudulent reports against other users.
 
 Detailed rules and examples are in our [Community Guidelines](./guidelines).
 
 ## 5. Moderation, reporting, and blocking
 
-FORKD includes the following moderation features as required by Apple App Store Review Guideline 1.2:
+CRAVE includes the following moderation features as required by Apple App Store Review Guideline 1.2:
 
 - **Report:** Any post, comment, or profile can be reported. Reports are routed to our moderation queue and reviewed in a timely manner.
 - **Block:** Any user can block another user. Blocked users cannot see your content, message you, or interact with your posts.
@@ -68,7 +68,7 @@ You can delete your account at any time from **Settings → Account → Delete A
 
 ## 7. Third-party services
 
-FORKD relies on the following third-party services. By using FORKD, you also agree to their applicable terms:
+CRAVE relies on the following third-party services. By using CRAVE, you also agree to their applicable terms:
 
 - **Apple, Inc.** — Sign in with Apple, App Store distribution, push notifications.
 - **Google LLC** — Google Sign-In.
@@ -80,19 +80,19 @@ These third parties are bound by data-processing agreements requiring protection
 
 ## 8. Intellectual property
 
-FORKD, the FORKD logo, and all related software, trademarks, and design elements are owned by us. Except for the license you grant us in Section 3 and the limited right to use the app, no other rights are granted to you.
+CRAVE, the CRAVE logo, and all related software, trademarks, and design elements are owned by us. Except for the license you grant us in Section 3 and the limited right to use the app, no other rights are granted to you.
 
 ## 9. Disclaimers
 
-FORKD is provided **"as is" and "as available"**. We make no warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee that the service will be uninterrupted, error-free, or free of harmful components. Reviews and recommendations on FORKD are user-generated and do not constitute medical, dietary, allergen, or safety advice — verify allergens, ingredients, and food-safety information directly with the relevant restaurant or producer.
+CRAVE is provided **"as is" and "as available"**. We make no warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement. We do not guarantee that the service will be uninterrupted, error-free, or free of harmful components. Reviews and recommendations on CRAVE are user-generated and do not constitute medical, dietary, allergen, or safety advice — verify allergens, ingredients, and food-safety information directly with the relevant restaurant or producer.
 
 ## 10. Limitation of liability
 
-To the maximum extent permitted by law, in no event will we be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, arising out of or related to your use of FORKD. Our total liability for any claim arising out of or related to FORKD will not exceed **USD $50** or the amount you have paid us in the past twelve months, whichever is greater.
+To the maximum extent permitted by law, in no event will we be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, arising out of or related to your use of CRAVE. Our total liability for any claim arising out of or related to CRAVE will not exceed **USD $50** or the amount you have paid us in the past twelve months, whichever is greater.
 
 ## 11. Termination
 
-We may suspend or terminate your access to FORKD at any time, with or without notice, for any reason, including violation of these Terms. You may stop using FORKD at any time and delete your account as described in Section 6.
+We may suspend or terminate your access to CRAVE at any time, with or without notice, for any reason, including violation of these Terms. You may stop using CRAVE at any time and delete your account as described in Section 6.
 
 ## 12. Changes to these Terms
 
@@ -104,12 +104,12 @@ These Terms are governed by the laws of the jurisdiction in which we are domicil
 
 ## 14. Apple App Store additional terms
 
-If you obtained FORKD through the Apple App Store, the following additional terms apply:
+If you obtained CRAVE through the Apple App Store, the following additional terms apply:
 
-- These Terms are between you and us, not Apple. Apple is **not responsible** for FORKD or its content.
-- Apple has **no obligation** to provide maintenance or support for FORKD.
-- In the event of any failure of FORKD to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any). To the maximum extent permitted by applicable law, Apple has **no other warranty obligation** with respect to FORKD.
-- Apple is **not responsible** for addressing any claims by you or any third party relating to FORKD or your possession or use of FORKD.
+- These Terms are between you and us, not Apple. Apple is **not responsible** for CRAVE or its content.
+- Apple has **no obligation** to provide maintenance or support for CRAVE.
+- In the event of any failure of CRAVE to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any). To the maximum extent permitted by applicable law, Apple has **no other warranty obligation** with respect to CRAVE.
+- Apple is **not responsible** for addressing any claims by you or any third party relating to CRAVE or your possession or use of CRAVE.
 - Apple and its subsidiaries are **third-party beneficiaries** of these Terms and may enforce them against you.
 
 ## 15. Contact
@@ -118,4 +118,4 @@ Questions about these Terms? Email **szedash@gmail.com**.
 
 ---
 
-*Last updated: 2026-05-07*
+*Last updated: 2026-05-31*

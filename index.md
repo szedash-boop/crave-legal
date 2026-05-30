@@ -1,13 +1,13 @@
 ---
 layout: default
-title: FORKD Legal
+title: CRAVE Legal
 ---
 
-# FORKD Legal
+# CRAVE Legal
 
 Food tastes better when shared.
 
-These pages cover the legal documents for **FORKD**, a social food-review app for iOS.
+These pages cover the legal documents for **CRAVE**, a social food-review app for iOS.
 
 - [Terms of Service](./terms)
 - [Privacy Policy](./privacy)
@@ -17,4 +17,4 @@ These pages cover the legal documents for **FORKD**, a social food-review app fo
 
 ---
 
-*Last updated: 2026-05-07*
+*Last updated: 2026-05-31*

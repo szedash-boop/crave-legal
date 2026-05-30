@@ -3,12 +3,12 @@ layout: default
 title: Community Guidelines
 ---
 
-# FORKD — Community Guidelines
+# CRAVE — Community Guidelines
 
-**Effective date:** 2026-05-07
-**Version:** 2026-05-06
+**Effective date:** 2026-05-31
+**Version:** 2026-05-31
 
-FORKD is a place to share what you eat with people who care. Keep it generous, keep it honest, and treat other users the way you would treat someone sharing a table with you.
+CRAVE is a place to share what you eat with people who care. Keep it generous, keep it honest, and treat other users the way you would treat someone sharing a table with you.
 
 These Guidelines work alongside our [Terms of Service](./terms). Violating them can result in content removal, feature limits, or account termination.
 
@@ -42,7 +42,7 @@ These Guidelines work alongside our [Terms of Service](./terms). Violating them 
 
 ### 4. Misinformation and impersonation
 
-- No impersonation of other people, restaurants, brands, or FORKD staff.
+- No impersonation of other people, restaurants, brands, or CRAVE staff.
 - No fabricated reviews — do not post about places you have not been or food you have not eaten.
 - No paid or sponsored content disguised as an organic review. Disclosure is required.
 
@@ -62,7 +62,7 @@ These Guidelines work alongside our [Terms of Service](./terms). Violating them 
 
 - Reviews must be your honest first-hand experience.
 - If you have a financial or personal relationship with a place (you own it, work there, or were paid to post), disclose it clearly.
-- Do not use FORKD to extort restaurants ("post nice or I will leave a 1-star review").
+- Do not use CRAVE to extort restaurants ("post nice or I will leave a 1-star review").
 
 ## How we enforce these rules
 
@@ -79,11 +79,11 @@ These Guidelines work alongside our [Terms of Service](./terms). Violating them 
 
 ## Children and minors
 
-FORKD is rated **12+** and is not intended for users under **13**. Do not post identifiable photos, full names, or location details of minors who have not consented (or whose guardians have not consented).
+CRAVE is rated **12+** and is not intended for users under **13**. Do not post identifiable photos, full names, or location details of minors who have not consented (or whose guardians have not consented).
 
 ## Content beyond the app's age rating
 
-FORKD does not host creator content above its 12+ rating. If you encounter such content, report it. Repeated violations result in account termination.
+CRAVE does not host creator content above its 12+ rating. If you encounter such content, report it. Repeated violations result in account termination.
 
 ## Contact
 
@@ -91,4 +91,4 @@ Questions, appeals, or safety concerns: **szedash@gmail.com**.
 
 ---
 
-*Last updated: 2026-05-07*
+*Last updated: 2026-05-31*
